@@ -7,3 +7,5 @@ console.log(str)
 
 let str = 'Hello World'
 console.log(str)    
+
+let name = 'Arpana'
